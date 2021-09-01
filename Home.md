@@ -9,7 +9,7 @@ _**Project Status:**_ Complete
 
 _**Hosted On:**_ Netlify
 
-_**Project URL:**_ https://tutorial-website-backend.herokuapp.com/
+_**Project URL:**_ 
 
 * The frontend is made using reactjs.
 * The designing part is done using only **CSS**.
